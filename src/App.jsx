@@ -190,6 +190,7 @@ function UploadModal({ onClose, onComplete }) {
             </div>
             {error ? <p className="form-error"><AlertCircle size={15} /> {error}</p> : null}
             <div className="import-steps"><div><span>01</span><p>Export your data at <a href="https://letterboxd.com/data/export/" target="_blank" rel="noreferrer">Letterboxd ↗</a></p></div><div><span>02</span><p>Upload the original ZIP</p></div><div><span>03</span><p>Explore your film life</p></div></div>
+            <p className="import-hosting-note">Runs on free hosting — waking up after idle periods can take ~40 seconds.</p>
             <button className="button button-primary button-wide" disabled={!file} onClick={processFile}>Read my film diary <ArrowRight size={17} /></button>
             <p className="privacy-note">Your export is processed on the CineStats server, never shared, and your results are deleted automatically after about 30 minutes. Matched films are enriched with metadata, community ratings and poster artwork using the <a href="https://www.themoviedb.org" target="_blank" rel="noopener noreferrer">TMDB API</a>.</p>
           </>

@@ -197,6 +197,7 @@ a { color: inherit; text-decoration: none; }
 .import-steps > div > span { display: grid; place-items: center; width: 23px; height: 23px; border: 1px solid var(--line); color: var(--brass); font: 8px var(--mono); flex-shrink: 0; }
 .import-steps p { font-size: 11px; color: var(--ink-soft); margin: 0; }
 .import-steps a { color: var(--red-light); text-decoration: underline; text-underline-offset: 3px; }
+.import-hosting-note { color: var(--muted); font-size: 10px; line-height: 1.55; margin: 14px 0 14px; }
 .privacy-note { color: var(--muted); font-size: 9px; line-height: 1.7; text-align: center; margin: 16px 0 0; }
 .form-error { display: flex; align-items: flex-start; gap: 8px; color: #f29c8b; font-size: 11px; line-height: 1.6; margin: 15px 0 0; }
 .form-error svg { flex-shrink: 0; margin-top: 1px; }
